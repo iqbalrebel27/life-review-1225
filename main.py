@@ -1,10 +1,10 @@
-"""The Hallway Bucket — a one-line review of my own life in 2026."""
+"""The Only Hacker — a one-line review of my own life in 2026."""
 
 import os
 
 TEXT = (
-    "One star: in January he promised to fix the leaking roof, "
-    "and now the hallway bucket has its own chair, name, and visiting hours."
+    "One star: for security, I changed my password twelve times in 2026 "
+    "— the only hacker I locked out was me."
 )
 
 
