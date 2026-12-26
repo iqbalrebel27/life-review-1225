@@ -1,10 +1,10 @@
-"""The Only Hacker — a one-line review of my own life in 2026."""
+"""Big Opportunities — a one-line review of my own life in 2026."""
 
 import os
 
 TEXT = (
-    "One star: for security, I changed my password twelve times in 2026 "
-    "— the only hacker I locked out was me."
+    "I bought shiny formal shoes in March for big opportunities; by December I'd worn them twice, "
+    "both times to buy instant noodles."
 )
 
 
